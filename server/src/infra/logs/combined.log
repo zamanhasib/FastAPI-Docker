@@ -18819,3 +18819,6 @@ Foreign key constraint violated on the constraint: `Product_categoryId_fkey`
 [2025-06-24T19:34:31.647Z] [32MINFO[39M: ::1 - - [24/Jun/2025:19:34:31 +0000] "GET /api/v1/users/me HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 [2025-06-24T19:34:31.869Z] [32MINFO[39M: ::1 - - [24/Jun/2025:19:34:31 +0000] "POST /api/v1/graphql HTTP/1.1" 200 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 [2025-06-24T19:34:58.887Z] [32MINFO[39M: ::1 - - [24/Jun/2025:19:34:58 +0000] "POST /api/v1/graphql HTTP/1.1" 200 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+[2025-07-11T18:07:08.884Z] [32MINFO[39M: ::1 - - [11/Jul/2025:18:07:08 +0000] "GET /api/v1/products?sort=price:asc HTTP/1.1" 200 577 "-" "PostmanRuntime/7.44.1"
+[2025-07-11T18:07:26.732Z] [32MINFO[39M: ::1 - - [11/Jul/2025:18:07:26 +0000] "GET /api/v1/attributes HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
+[2025-07-11T18:07:51.581Z] [32MINFO[39M: ::1 - - [11/Jul/2025:18:07:51 +0000] "POST /api/v1/graphql HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
