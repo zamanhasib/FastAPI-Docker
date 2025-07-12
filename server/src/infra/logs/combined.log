@@ -18822,3 +18822,31 @@ Foreign key constraint violated on the constraint: `Product_categoryId_fkey`
 [2025-07-11T18:07:08.884Z] [32MINFO[39M: ::1 - - [11/Jul/2025:18:07:08 +0000] "GET /api/v1/products?sort=price:asc HTTP/1.1" 200 577 "-" "PostmanRuntime/7.44.1"
 [2025-07-11T18:07:26.732Z] [32MINFO[39M: ::1 - - [11/Jul/2025:18:07:26 +0000] "GET /api/v1/attributes HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
 [2025-07-11T18:07:51.581Z] [32MINFO[39M: ::1 - - [11/Jul/2025:18:07:51 +0000] "POST /api/v1/graphql HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:05:12.092Z] [31MERROR[39M: Invalid access token, please log in
+[2025-07-12T15:05:12.153Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:05:12 +0000] "POST /api/v1/categories HTTP/1.1" 401 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:05:33.734Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:05:33 +0000] "POST /api/v1/auth/sign-up HTTP/1.1" 201 358 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:05:36.129Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:05:36 +0000] "POST /api/v1/categories HTTP/1.1" 201 260 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:05:52.177Z] [31MERROR[39M: Invalid input. Please check your request data.
+[2025-07-12T15:05:52.186Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:05:52 +0000] "POST /api/v1/attributes HTTP/1.1" 400 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:06:58.396Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:06:58 +0000] "POST /api/v1/attributes HTTP/1.1" 201 223 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:09.324Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:09 +0000] "POST /api/v1/attributes HTTP/1.1" 201 225 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:14.841Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:14 +0000] "GET /api/v1/attributes HTTP/1.1" 200 405 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:29.791Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:29 +0000] "POST /api/v1/attributes/value HTTP/1.1" 201 286 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:32.541Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:32 +0000] "POST /api/v1/attributes/value HTTP/1.1" 201 288 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:48.722Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:48 +0000] "POST /api/v1/attributes/value HTTP/1.1" 201 282 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:52.879Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:52 +0000] "POST /api/v1/attributes/value HTTP/1.1" 201 282 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:07:56.024Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:07:56 +0000] "GET /api/v1/attributes HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:09:00.681Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:09:00 +0000] "GET /api/v1/categories HTTP/1.1" 200 296 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:09:10.400Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:09:10 +0000] "POST /api/v1/attributes/assign-category HTTP/1.1" 201 328 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:09:50.786Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:09:50 +0000] "POST /api/v1/attributes/assign-category HTTP/1.1" 201 328 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:15:05.056Z] [31MERROR[39M: Variants are required
+[2025-07-12T15:15:05.077Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:15:05 +0000] "POST /api/v1/products HTTP/1.1" 400 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:20:39.002Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:20:39 +0000] "GET /api/v1/attributes HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:21:41.169Z] [31MERROR[39M: Invalid access token, please log in
+[2025-07-12T15:21:41.183Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:21:41 +0000] "POST /api/v1/products HTTP/1.1" 401 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:21:48.058Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:21:48 +0000] "POST /api/v1/auth/sign-in HTTP/1.1" 200 357 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:21:50.532Z] [31MERROR[39M: One or more attribute IDs are invalid
+[2025-07-12T15:21:50.539Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:21:50 +0000] "POST /api/v1/products HTTP/1.1" 400 495 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:22:11.973Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:22:11 +0000] "POST /api/v1/products HTTP/1.1" 201 - "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:25:57.737Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:25:57 +0000] "GET /api/v1/variants HTTP/1.1" 200 874 "-" "PostmanRuntime/7.44.1"
+[2025-07-12T15:26:26.042Z] [32MINFO[39M: ::1 - - [12/Jul/2025:15:26:26 +0000] "GET /api/v1/variants/sku/TSH-RED-M HTTP/1.1" 200 - "-" "PostmanRuntime/7.44.1"
