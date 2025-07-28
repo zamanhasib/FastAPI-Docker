@@ -23112,3 +23112,56 @@ Foreign key constraint violated on the constraint: `Product_categoryId_fkey`
 [2025-07-25T12:18:29.684Z] [32MINFO[39M: ::1 - - [25/Jul/2025:12:18:29 +0000] "POST /api/v1/analytics/interactions HTTP/1.1" 200 321 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
 [2025-07-25T12:18:29.685Z] [32MINFO[39M: ::1 - - [25/Jul/2025:12:18:29 +0000] "POST /api/v1/analytics/interactions HTTP/1.1" 200 321 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
 [2025-07-25T12:18:29.690Z] [32MINFO[39M: ::1 - - [25/Jul/2025:12:18:29 +0000] "POST /api/v1/analytics/interactions HTTP/1.1" 200 321 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:45:35.006Z] [31MERROR[39M: Refresh token not found
+[2025-07-27T23:46:06.210Z] [31MERROR[39M: Refresh token not found
+[2025-07-27T23:46:40.877Z] [31MERROR[39M: Prisma error: 
+Invalid `prisma.user.findUnique()` invocation in
+/home/abdelrahman_aboalkhair/dev/personal/ss-ecommerce/src/server/src/modules/auth/auth.repository.ts:12:24
+
+   9 }
+  10 
+  11 async findUserByEmailWithPassword(email: string) {
+→ 12   return prisma.user.findUnique(
+The table `public.User` does not exist in the current database.
+[2025-07-27T23:47:28.856Z] [31MERROR[39M: Prisma error: 
+Invalid `prisma.user.findUnique()` invocation in
+/home/abdelrahman_aboalkhair/dev/personal/ss-ecommerce/src/server/src/modules/auth/auth.repository.ts:6:24
+
+  3 
+  4 export class AuthRepository {
+  5   async findUserByEmail(email: string) {
+→ 6     return prisma.user.findUnique(
+The table `public.User` does not exist in the current database.
+[2025-07-27T23:49:24.124Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:24 +0000] "POST /api/v1/auth/sign-up HTTP/1.1" 201 358 "-" "PostmanRuntime/7.44.1"
+[2025-07-27T23:49:34.133Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/auth/sign-in HTTP/1.1" 200 357 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.375Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" - - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.390Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" - - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.396Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" - - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.450Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/auth/refresh-token HTTP/1.1" 200 406 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.474Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "GET /api/v1/cart/count HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.545Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.546Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.551Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-27T23:49:34.557Z] [32MINFO[39M: ::1 - - [27/Jul/2025:23:49:34 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:03.046Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:03 +0000] "POST /api/v1/auth/refresh-token HTTP/1.1" 200 406 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:03.262Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:03 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:03.264Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:03 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:03.266Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:03 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:03.273Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:03 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:03.395Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:03 +0000] "GET /api/v1/cart/count HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:27.821Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:27 +0000] "POST /api/v1/auth/refresh-token HTTP/1.1" 200 406 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:27.927Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:27 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:27.927Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:27 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:27.927Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:27 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:27.936Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:27 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:04:28.372Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:04:28 +0000] "GET /api/v1/cart/count HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:08:41.154Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:08:41 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:08:41.155Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:08:41 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:08:41.160Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:08:41 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:08:41.170Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:08:41 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:09:12.253Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:09:12 +0000] "POST /api/v1/auth/refresh-token HTTP/1.1" 200 406 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:09:12.335Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:09:12 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:09:12.346Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:09:12 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:09:12.347Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:09:12 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:09:12.355Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:09:12 +0000] "POST /api/v1/graphql HTTP/1.1" 200 102 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+[2025-07-28T00:09:12.615Z] [32MINFO[39M: ::1 - - [28/Jul/2025:00:09:12 +0000] "GET /api/v1/cart/count HTTP/1.1" 304 - "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
